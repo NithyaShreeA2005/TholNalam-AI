@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn how TholNalam uses AI to classify skin conditions in three simple steps.">
+  <title>How It Works – TholNalam</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container navbar__inner">
+    <a href="index.html" class="navbar__logo" aria-label="TholNalam Home">
+      <img src="assets/logo/logo-light.png" alt="TholNalam" class="logo-light">
+      <img src="assets/logo/logo-dark.png"  alt="TholNalam" class="logo-dark">
+    </a>
+    <ul class="navbar__nav" role="list">
+      <li><a href="index.html"           class="navbar__link">Home</a></li>
+      <li><a href="how-it-works.html"    class="navbar__link active">How It Works</a></li>
+      <li><a href="skin-conditions.html" class="navbar__link">Skin Conditions</a></li>
+      <li><a href="about.html"           class="navbar__link">About</a></li>
+    </ul>
+    <div class="navbar__actions">
+      <button class="theme-toggle" aria-label="Toggle theme">
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun"  width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <a href="upload.html" class="btn btn--primary">Get Started</a>
+    </div>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-nav" role="navigation">
+  <a href="index.html"           class="mobile-nav__link">Home</a>
+  <a href="how-it-works.html"    class="mobile-nav__link active">How It Works</a>
+  <a href="skin-conditions.html" class="mobile-nav__link">Skin Conditions</a>
+  <a href="about.html"           class="mobile-nav__link">About</a>
+  <div class="mobile-nav__divider"></div>
+  <a href="upload.html" class="btn btn--primary btn--full">Get Started</a>
+</div>
+
+<!-- HERO -->
+<section class="about-hero" aria-labelledby="hiw-heading">
+  <div class="container text-center page-enter">
+    <div class="eyebrow" style="display:inline-block;margin-bottom:var(--space-4)">Process Overview</div>
+    <h1 id="hiw-heading">How TholNalam Works</h1>
+    <p style="font-size:1.0625rem;color:var(--color-text);max-width:600px;margin:var(--space-4) auto 0">
+      A transparent three-step process — from uploading your skin image to exploring AI-generated classification results.
+    </p>
+  </div>
+</section>
+
+<!-- STEPS DETAIL -->
+<section class="section">
+  <div class="container">
+    <!-- Step 1 -->
+    <div class="grid-2" style="margin-bottom:var(--space-16);align-items:center">
+      <div>
+        <div class="eyebrow" style="display:inline-block;margin-bottom:var(--space-4)">Step 1</div>
+        <h2>Upload Your Skin Image</h2>
+        <p>Choose a clear, well-lit photograph of the affected skin area. TholNalam supports JPG, JPEG and PNG formats up to 10 MB.</p>
+        <ul style="margin:var(--space-5) 0 var(--space-5) var(--space-5);display:flex;flex-direction:column;gap:var(--space-3)">
+          <li style="list-style:disc;font-size:0.9375rem;color:var(--color-text)">Use natural or bright, even lighting</li>
+          <li style="list-style:disc;font-size:0.9375rem;color:var(--color-text)">Keep the affected area clearly in focus</li>
+          <li style="list-style:disc;font-size:0.9375rem;color:var(--color-text)">Avoid filters, beauty effects or compression</li>
+          <li style="list-style:disc;font-size:0.9375rem;color:var(--color-text)">Ensure the skin area fills most of the frame</li>
+        </ul>
+        <a href="upload.html" class="btn btn--primary">Upload an Image</a>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:center;">
+        <div style="width:100%;max-width:360px;background:var(--color-white);border:2px dashed var(--color-primary);border-radius:var(--radius-xl);padding:var(--space-12) var(--space-8);text-align:center;box-shadow:var(--shadow-card)">
+          <div style="width:72px;height:72px;background:rgba(8,116,204,0.1);border-radius:var(--radius-xl);display:flex;align-items:center;justify-content:center;margin:0 auto var(--space-5);color:var(--color-primary)">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          </div>
+          <p style="font-weight:700;color:var(--color-text-dark);margin-bottom:var(--space-2)">Drag &amp; Drop or Browse</p>
+          <p style="font-size:0.875rem;color:var(--color-text-muted)">JPG, JPEG, PNG · Max 10 MB</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Step 2 -->
+    <div class="grid-2" style="margin:var(--space-16) 0;align-items:center">
+      <div style="display:flex;align-items:center;justify-content:center;order:1" aria-hidden="true">
+        <div style="width:100%;max-width:340px;background:var(--color-white);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:var(--space-8);box-shadow:var(--shadow-card);text-align:center">
+          <div class="analysis-pulse" style="margin:0 auto var(--space-6);">
+            <div class="analysis-pulse__inner">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:var(--space-2)">
+            <div style="background:rgba(8,116,204,0.08);border-radius:var(--radius-sm);padding:8px 14px;font-size:0.85rem;color:var(--color-primary);font-weight:600">✓ Image preparation</div>
+            <div style="background:rgba(8,116,204,0.08);border-radius:var(--radius-sm);padding:8px 14px;font-size:0.85rem;color:var(--color-primary);font-weight:600">✓ Feature extraction</div>
+            <div style="background:rgba(8,116,204,0.12);border-radius:var(--radius-sm);padding:8px 14px;font-size:0.85rem;color:var(--color-primary);font-weight:700;animation:pulse-icon 1.5s infinite">⟳ AI classification…</div>
+            <div style="background:var(--color-border);border-radius:var(--radius-sm);padding:8px 14px;font-size:0.85rem;color:var(--color-text-muted)">⏳ Result preparation</div>
+          </div>
+        </div>
+      </div>
+      <div style="order:2">
+        <div class="eyebrow" style="display:inline-block;margin-bottom:var(--space-4)">Step 2</div>
+        <h2>AI Processes Your Image</h2>
+        <p>Once you confirm your image, TholNalam sends it to the AI backend where the deep-learning model analyses it through four processing stages:</p>
+        <ol style="margin:var(--space-5) 0 var(--space-5) var(--space-5);display:flex;flex-direction:column;gap:var(--space-3)">
+          <li style="list-style:decimal;font-size:0.9375rem;color:var(--color-text)"><strong style="color:var(--color-text-dark)">Image preparation</strong> – resizing and normalising the input</li>
+          <li style="list-style:decimal;font-size:0.9375rem;color:var(--color-text)"><strong style="color:var(--color-text-dark)">Visual feature extraction</strong> – identifying patterns and textures</li>
+          <li style="list-style:decimal;font-size:0.9375rem;color:var(--color-text)"><strong style="color:var(--color-text-dark)">AI classification</strong> – matching features against 23 categories</li>
+          <li style="list-style:decimal;font-size:0.9375rem;color:var(--color-text)"><strong style="color:var(--color-text-dark)">Result preparation</strong> – assembling confidence scores and insights</li>
+        </ol>
+        <div class="disclaimer" role="note">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <span>Processing time depends on server load and image size. No data is permanently stored without your knowledge.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Step 3 -->
+    <div class="grid-2" style="margin-top:var(--space-16);align-items:center">
+      <div>
+        <div class="eyebrow" style="display:inline-block;margin-bottom:var(--space-4)">Step 3</div>
+        <h2>Explore Your Classification Results</h2>
+        <p>The results screen shows the predicted skin condition category, model confidence scores and educational information — clearly labelled as AI-generated, not a medical diagnosis.</p>
+        <ul style="margin:var(--space-5) 0 var(--space-5) var(--space-5);display:flex;flex-direction:column;gap:var(--space-3)">
+          <li style="list-style:disc;font-size:0.9375rem;color:var(--color-text)">Predicted condition with model confidence score</li>
+          <li style="list-style:disc;font-size:0.9375rem;color:var(--color-text)">Top three alternative predictions</li>
+          <li style="list-style:disc;font-size:0.9375rem;color:var(--color-text)">Educational description of the predicted category</li>
+          <li style="list-style:disc;font-size:0.9375rem;color:var(--color-text)">Recommended next steps and healthcare guidance</li>
+          <li style="list-style:disc;font-size:0.9375rem;color:var(--color-text)">Downloadable HTML report for personal reference</li>
+        </ul>
+        <a href="upload.html" class="btn btn--primary">Start Analysis</a>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:center;" aria-hidden="true">
+        <div style="width:100%;max-width:360px;background:var(--color-white);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:var(--space-6);box-shadow:var(--shadow-card)">
+          <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--color-text-muted);margin-bottom:var(--space-3)">Predicted Condition</div>
+          <div style="font-size:1.3rem;font-weight:700;color:var(--color-text-dark);margin-bottom:var(--space-2)">Acne and Rosacea</div>
+          <div style="font-size:2rem;font-weight:900;color:var(--color-primary);margin-bottom:var(--space-1)">87%</div>
+          <div style="font-size:0.8rem;color:var(--color-text-muted);margin-bottom:var(--space-4)">Model confidence score</div>
+          <div class="confidence-bar" style="margin-bottom:var(--space-5)">
+            <div class="confidence-bar__fill confidence-bar__fill--high" style="width:87%"></div>
+          </div>
+          <div style="font-size:0.75rem;color:var(--color-text-muted);text-align:center;border-top:1px solid var(--color-border);padding-top:var(--space-4)">
+            For informational purposes only. Not a diagnosis.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DISCLAIMER -->
+<section class="section--sm" style="background:var(--color-white);border-top:1px solid var(--color-border)">
+  <div class="container">
+    <div class="disclaimer" role="note">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <div>
+        <strong>Important:</strong> TholNalam results are AI-generated predictions based on visual pattern matching. They are for <strong>informational and educational purposes only</strong> and must not replace professional medical evaluation. Always consult a qualified dermatologist or healthcare professional for diagnosis and treatment.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div class="container">
+    <h2>Ready to Try It?</h2>
+    <p>Upload a skin image and explore what the AI identifies.</p>
+    <a href="upload.html" class="btn btn--white btn--lg">Analyze Your Skin</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <img src="assets/logo/logo-dark.png" alt="TholNalam" class="logo-dark">
+          <img src="assets/logo/logo-light.png" alt="TholNalam" class="logo-light" style="display:none">
+        </div>
+        <p>AI-powered skin image classification for educational insight. Not a medical device.</p>
+      </div>
+      <div>
+        <div class="footer__col-title">Navigate</div>
+        <ul class="footer__links">
+          <li><a href="index.html"           class="footer__link">Home</a></li>
+          <li><a href="how-it-works.html"    class="footer__link">How It Works</a></li>
+          <li><a href="skin-conditions.html" class="footer__link">Skin Conditions</a></li>
+          <li><a href="about.html"           class="footer__link">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Tools</div>
+        <ul class="footer__links">
+          <li><a href="upload.html"  class="footer__link">Upload Image</a></li>
+          <li><a href="faq.html"     class="footer__link">FAQ</a></li>
+          <li><a href="contact.html" class="footer__link">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Legal</div>
+        <ul class="footer__links">
+          <li><a href="privacy.html" class="footer__link">Privacy Policy</a></li>
+          <li><a href="terms.html"   class="footer__link">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 TholNalam. For educational purposes only. Not a medical device.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/theme.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

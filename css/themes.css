@@ -1,0 +1,133 @@
+/* ============================================================
+   TholNalam – Skin Intelligence
+   themes.css  –  Light / Dark Theme Specific Overrides
+   ============================================================ */
+
+/* ── Light Theme (default) ── */
+[data-theme="light"] {
+  color-scheme: light;
+}
+[data-theme="light"] .navbar {
+  background: #fff;
+}
+[data-theme="light"] .footer {
+  background: var(--color-primary-deep);
+}
+[data-theme="light"] .upload-zone {
+  background: rgba(8,116,204,0.03);
+}
+[data-theme="light"] .faq-item {
+  background: #fff;
+}
+[data-theme="light"] .condition-card,
+[data-theme="light"] .card,
+[data-theme="light"] .result-card,
+[data-theme="light"] .step-card,
+[data-theme="light"] .mvg-card {
+  background: #fff;
+}
+[data-theme="light"] .analysis-stage {
+  background: #fff;
+}
+[data-theme="light"] .next-step {
+  background: var(--color-bg);
+}
+
+/* ── Dark Theme ── */
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+[data-theme="dark"] .navbar {
+  background: #0f1d2f;
+  border-color: #1e3250;
+}
+[data-theme="dark"] .mobile-nav {
+  background: #0f1d2f;
+  border-color: #1e3250;
+}
+[data-theme="dark"] .hero {
+  background: linear-gradient(160deg, #0d1b2e 0%, #111e30 60%, #0d2033 100%);
+}
+[data-theme="dark"] .footer {
+  background: #070f1c;
+}
+[data-theme="dark"] .upload-zone {
+  background: rgba(8,116,204,0.06);
+}
+[data-theme="dark"] .upload-zone:hover,
+[data-theme="dark"] .upload-zone.drag-over {
+  background: rgba(8,116,204,0.12);
+}
+[data-theme="dark"] .condition-card,
+[data-theme="dark"] .card,
+[data-theme="dark"] .result-card,
+[data-theme="dark"] .step-card,
+[data-theme="dark"] .mvg-card,
+[data-theme="dark"] .faq-item,
+[data-theme="dark"] .feature-item,
+[data-theme="dark"] .analysis-stage,
+[data-theme="dark"] .results-image-panel {
+  background: #121f33;
+  border-color: #1e3250;
+}
+[data-theme="dark"] .hero__eyebrow,
+[data-theme="dark"] .section-header .eyebrow {
+  background: rgba(8,116,204,0.18);
+}
+[data-theme="dark"] .search-bar__input,
+[data-theme="dark"] .form-input,
+[data-theme="dark"] .filter-pill {
+  background: #121f33;
+  border-color: #1e3250;
+  color: var(--color-text-dark);
+}
+[data-theme="dark"] .filter-pill:hover,
+[data-theme="dark"] .filter-pill.active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+[data-theme="dark"] .next-step {
+  background: #0d1b2e;
+  border-color: #1e3250;
+}
+[data-theme="dark"] .disclaimer {
+  background: rgba(8,116,204,0.08);
+  border-color: #1e3250;
+}
+[data-theme="dark"] .toast {
+  background: #121f33;
+  border-color: #1e3250;
+}
+[data-theme="dark"] .btn--ghost {
+  border-color: #1e3250;
+  color: var(--color-text);
+}
+[data-theme="dark"] .btn--ghost:hover {
+  background: #1e3250;
+  color: var(--color-text-dark);
+}
+[data-theme="dark"] .btn--secondary {
+  color: var(--color-cyan);
+  border-color: var(--color-cyan);
+}
+[data-theme="dark"] .btn--secondary:hover {
+  background: var(--color-cyan);
+  color: #fff;
+}
+[data-theme="dark"] .about-hero,
+[data-theme="dark"] .policy-hero {
+  background: linear-gradient(160deg, #0d1b2e 0%, #111e30 100%);
+}
+[data-theme="dark"] .cta-band {
+  background: linear-gradient(135deg, #0874CC 0%, #28B9DD 100%);
+}
+[data-theme="dark"] .error-page__code {
+  -webkit-text-fill-color: transparent;
+}
+[data-theme="dark"] .condition-card__img {
+  background: linear-gradient(135deg, #0d1b2e, #1e3250);
+}
+[data-theme="dark"] .progress-bar { background: #1e3250; }
+[data-theme="dark"] .confidence-bar { background: #1e3250; }
+[data-theme="dark"] .divider { background: #1e3250; }

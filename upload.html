@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Upload a skin image for AI-powered classification by TholNalam.">
+  <title>Upload Image – TholNalam</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container navbar__inner">
+    <a href="index.html" class="navbar__logo" aria-label="TholNalam Home">
+      <img src="assets/logo/logo-light.png" alt="TholNalam" class="logo-light">
+      <img src="assets/logo/logo-dark.png"  alt="TholNalam" class="logo-dark">
+    </a>
+    <ul class="navbar__nav" role="list">
+      <li><a href="index.html"           class="navbar__link">Home</a></li>
+      <li><a href="how-it-works.html"    class="navbar__link">How It Works</a></li>
+      <li><a href="skin-conditions.html" class="navbar__link">Skin Conditions</a></li>
+      <li><a href="about.html"           class="navbar__link">About</a></li>
+    </ul>
+    <div class="navbar__actions">
+      <button class="theme-toggle" aria-label="Toggle theme">
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun"  width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+    </div>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-nav" role="navigation">
+  <a href="index.html"           class="mobile-nav__link">Home</a>
+  <a href="how-it-works.html"    class="mobile-nav__link">How It Works</a>
+  <a href="skin-conditions.html" class="mobile-nav__link">Skin Conditions</a>
+  <a href="about.html"           class="mobile-nav__link">About</a>
+</div>
+
+<main style="min-height:calc(100vh - var(--nav-height));background:var(--gradient-hero);padding:var(--space-16) 0 var(--space-20)">
+  <div class="container" style="max-width:860px">
+    <!-- Breadcrumb -->
+    <nav aria-label="Breadcrumb" style="margin-bottom:var(--space-6)">
+      <ol style="display:flex;gap:var(--space-2);font-size:0.875rem;color:var(--color-text-muted);list-style:none">
+        <li><a href="index.html" style="color:var(--color-primary)">Home</a></li>
+        <li style="margin:0 4px">/</li>
+        <li style="color:var(--color-text-dark);font-weight:600">Upload Image</li>
+      </ol>
+    </nav>
+
+    <div class="page-enter upload-page-grid" style="display:grid;grid-template-columns:1fr 300px;gap:var(--space-8);align-items:start">
+      <!-- Upload Column -->
+      <div>
+        <h1 style="font-size:1.75rem;margin-bottom:var(--space-2)">Upload a Skin Image</h1>
+        <p style="color:var(--color-text);margin-bottom:var(--space-6)">Select or drag a clear photograph of the affected skin area for AI classification.</p>
+
+        <!-- Upload Zone -->
+        <div id="uploadZone" class="upload-zone" role="button" tabindex="0" aria-label="Click or drag to upload skin image">
+          <div class="upload-zone__icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          </div>
+          <p class="upload-zone__title">Drag &amp; drop your image here</p>
+          <p class="upload-zone__subtitle">or click to browse from your device</p>
+          <button id="browseBtn" class="btn btn--primary" type="button" onclick="event.stopPropagation()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+            Browse from Device
+          </button>
+          <p class="upload-zone__formats">Supported formats: JPG, JPEG, PNG &nbsp;·&nbsp; Maximum size: 10 MB</p>
+          <input type="file" id="fileInput" accept=".jpg,.jpeg,.png,image/jpeg,image/png" class="sr-only" aria-label="Select image file">
+        </div>
+
+        <!-- Error display -->
+        <div id="uploadError" class="hidden" style="margin-top:var(--space-4)" aria-live="assertive"></div>
+
+        <!-- Privacy note -->
+        <div class="disclaimer" style="margin-top:var(--space-5)" role="note">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <span><strong>Privacy:</strong> Uploaded images are processed according to our <a href="privacy.html">Privacy Policy</a>. Do not upload identifiable photographs unless you accept the applicable privacy terms.</span>
+        </div>
+      </div>
+
+      <!-- Guidelines Column -->
+      <aside>
+        <div class="card" style="margin-bottom:var(--space-5)">
+          <h3 style="font-size:1rem;margin-bottom:var(--space-4);color:var(--color-text-dark)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:6px;color:var(--color-primary)" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Image Guidelines
+          </h3>
+          <ul style="display:flex;flex-direction:column;gap:var(--space-3)">
+            <li style="display:flex;gap:var(--space-2);font-size:0.875rem;color:var(--color-text)"><span style="color:var(--color-success);font-weight:700;flex-shrink:0">✓</span>Use clear, well-lit photos</li>
+            <li style="display:flex;gap:var(--space-2);font-size:0.875rem;color:var(--color-text)"><span style="color:var(--color-success);font-weight:700;flex-shrink:0">✓</span>Keep skin area in sharp focus</li>
+            <li style="display:flex;gap:var(--space-2);font-size:0.875rem;color:var(--color-text)"><span style="color:var(--color-success);font-weight:700;flex-shrink:0">✓</span>Fill the frame with the affected area</li>
+            <li style="display:flex;gap:var(--space-2);font-size:0.875rem;color:var(--color-text)"><span style="color:var(--color-error);font-weight:700;flex-shrink:0">✗</span>Avoid blurry or dark images</li>
+            <li style="display:flex;gap:var(--space-2);font-size:0.875rem;color:var(--color-text)"><span style="color:var(--color-error);font-weight:700;flex-shrink:0">✗</span>Avoid beauty filters or effects</li>
+            <li style="display:flex;gap:var(--space-2);font-size:0.875rem;color:var(--color-text)"><span style="color:var(--color-error);font-weight:700;flex-shrink:0">✗</span>Avoid heavy compression artifacts</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 style="font-size:1rem;margin-bottom:var(--space-4);color:var(--color-text-dark)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:6px;color:var(--color-warning)" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            Medical Notice
+          </h3>
+          <p style="font-size:0.8125rem;color:var(--color-text);line-height:1.6">TholNalam is an educational tool. Its predictions are <strong>not medical diagnoses</strong>. Always consult a qualified dermatologist for professional advice.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<script src="js/theme.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/main.js"></script>
+<script src="js/upload.js"></script>
+</body>
+</html>

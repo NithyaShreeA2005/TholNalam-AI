@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About TholNalam – AI-powered skin disease classification platform built on the DermNet dataset.">
+  <title>About – TholNalam</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container navbar__inner">
+    <a href="index.html" class="navbar__logo" aria-label="TholNalam Home">
+      <img src="assets/logo/logo-light.png" alt="TholNalam" class="logo-light">
+      <img src="assets/logo/logo-dark.png"  alt="TholNalam" class="logo-dark">
+    </a>
+    <ul class="navbar__nav" role="list">
+      <li><a href="index.html"           class="navbar__link">Home</a></li>
+      <li><a href="how-it-works.html"    class="navbar__link">How It Works</a></li>
+      <li><a href="skin-conditions.html" class="navbar__link">Skin Conditions</a></li>
+      <li><a href="about.html"           class="navbar__link active">About</a></li>
+    </ul>
+    <div class="navbar__actions">
+      <button class="theme-toggle" aria-label="Toggle theme">
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun"  width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <a href="upload.html" class="btn btn--primary">Get Started</a>
+    </div>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-nav" role="navigation">
+  <a href="index.html"           class="mobile-nav__link">Home</a>
+  <a href="how-it-works.html"    class="mobile-nav__link">How It Works</a>
+  <a href="skin-conditions.html" class="mobile-nav__link">Skin Conditions</a>
+  <a href="about.html"           class="mobile-nav__link active">About</a>
+  <div class="mobile-nav__divider"></div>
+  <a href="upload.html" class="btn btn--primary btn--full">Get Started</a>
+</div>
+
+<!-- HERO -->
+<section class="about-hero" aria-labelledby="about-heading">
+  <div class="container text-center page-enter">
+    <div class="eyebrow" style="display:inline-block;margin-bottom:var(--space-4)">Our Story</div>
+    <h1 id="about-heading">About TholNalam</h1>
+    <p style="font-size:1.0625rem;color:var(--color-text);max-width:600px;margin:var(--space-4) auto 0">
+      TholNalam is an AI-powered skin image classification platform built to make dermatological information more accessible through deep learning.
+    </p>
+  </div>
+</section>
+
+<!-- MISSION / VISION / GOAL -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="eyebrow">Our Purpose</div>
+      <h2>Mission, Vision &amp; Goal</h2>
+    </div>
+    <div class="mvg-grid">
+      <div class="mvg-card">
+        <div class="mvg-card__icon">🎯</div>
+        <h3>Mission</h3>
+        <p>To make skin health information more accessible to everyone by providing an AI-powered skin image classification tool that is easy to use, transparent and educationally informative.</p>
+      </div>
+      <div class="mvg-card">
+        <div class="mvg-card__icon">🔭</div>
+        <h3>Vision</h3>
+        <p>A world where technology empowers people to better understand their skin health, reduces barriers to dermatological knowledge and encourages timely professional consultation.</p>
+      </div>
+      <div class="mvg-card">
+        <div class="mvg-card__icon">✅</div>
+        <h3>Goal</h3>
+        <p>To build and deploy a reliable deep-learning model capable of classifying skin images into 23 categories, with a professional, accessible and medically responsible frontend interface.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECHNOLOGY -->
+<section class="section" style="background:var(--color-white);border-top:1px solid var(--color-border)">
+  <div class="container">
+    <div class="grid-2" style="align-items:center;gap:var(--space-16)">
+      <div>
+        <div class="eyebrow" style="display:inline-block;margin-bottom:var(--space-4)">The Technology</div>
+        <h2>Powered by Deep Learning</h2>
+        <p>TholNalam uses a Convolutional Neural Network (CNN) trained on the DermNet skin disease image dataset — one of the most comprehensive publicly available dermatological image collections.</p>
+        <p>The model is built with TensorFlow and served through a Python Flask API, allowing the frontend to send skin images and receive classification results in real time.</p>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);margin-top:var(--space-6)">
+          <div class="card" style="text-align:center;padding:var(--space-5)">
+            <div style="font-size:1.75rem;font-weight:900;color:var(--color-primary);margin-bottom:var(--space-1)">23</div>
+            <div style="font-size:0.8125rem;color:var(--color-text)">Classification Classes</div>
+          </div>
+          <div class="card" style="text-align:center;padding:var(--space-5)">
+            <div style="font-size:1.75rem;font-weight:900;color:var(--color-primary);margin-bottom:var(--space-1)">CNN</div>
+            <div style="font-size:0.8125rem;color:var(--color-text)">Deep Learning Model</div>
+          </div>
+          <div class="card" style="text-align:center;padding:var(--space-5)">
+            <div style="font-size:1.75rem;font-weight:900;color:var(--color-primary);margin-bottom:var(--space-1)">DermNet</div>
+            <div style="font-size:0.8125rem;color:var(--color-text)">Training Dataset</div>
+          </div>
+          <div class="card" style="text-align:center;padding:var(--space-5)">
+            <div style="font-size:1.75rem;font-weight:900;color:var(--color-primary);margin-bottom:var(--space-1)">Flask</div>
+            <div style="font-size:0.8125rem;color:var(--color-text)">Backend Framework</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="card" style="padding:var(--space-8)">
+          <h3 style="margin-bottom:var(--space-5)">How the AI Model Works</h3>
+          <ol style="display:flex;flex-direction:column;gap:var(--space-4);padding-left:0;list-style:none">
+            <li style="display:flex;gap:var(--space-3)">
+              <span style="width:28px;height:28px;border-radius:50%;background:var(--color-primary);color:#fff;font-weight:700;font-size:0.875rem;display:flex;align-items:center;justify-content:center;flex-shrink:0">1</span>
+              <div><strong style="color:var(--color-text-dark)">Input Processing</strong><br><span style="font-size:0.875rem;color:var(--color-text)">The skin image is resized and normalised to match the model's expected input dimensions.</span></div>
+            </li>
+            <li style="display:flex;gap:var(--space-3)">
+              <span style="width:28px;height:28px;border-radius:50%;background:var(--color-primary);color:#fff;font-weight:700;font-size:0.875rem;display:flex;align-items:center;justify-content:center;flex-shrink:0">2</span>
+              <div><strong style="color:var(--color-text-dark)">Feature Extraction</strong><br><span style="font-size:0.875rem;color:var(--color-text)">Convolutional layers extract visual features such as colour patterns, texture and edges.</span></div>
+            </li>
+            <li style="display:flex;gap:var(--space-3)">
+              <span style="width:28px;height:28px;border-radius:50%;background:var(--color-primary);color:#fff;font-weight:700;font-size:0.875rem;display:flex;align-items:center;justify-content:center;flex-shrink:0">3</span>
+              <div><strong style="color:var(--color-text-dark)">Classification</strong><br><span style="font-size:0.875rem;color:var(--color-text)">The softmax output layer assigns probability scores across all 23 condition categories.</span></div>
+            </li>
+            <li style="display:flex;gap:var(--space-3)">
+              <span style="width:28px;height:28px;border-radius:50%;background:var(--color-primary);color:#fff;font-weight:700;font-size:0.875rem;display:flex;align-items:center;justify-content:center;flex-shrink:0">4</span>
+              <div><strong style="color:var(--color-text-dark)">Result Delivery</strong><br><span style="font-size:0.875rem;color:var(--color-text)">The top prediction and confidence scores are returned to the frontend via the Flask API.</span></div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DATASET -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="eyebrow">Training Data</div>
+      <h2>The DermNet Dataset</h2>
+      <p>TholNalam's model is trained on DermNet — a large, publicly accessible dermatological image dataset covering a wide range of skin conditions.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card text-center">
+        <div style="font-size:2rem;margin-bottom:var(--space-3)" aria-hidden="true">🌐</div>
+        <h4 style="margin-bottom:var(--space-3)">Publicly Available</h4>
+        <p style="font-size:0.9rem">DermNet provides freely accessible dermatological images used for research and AI model training.</p>
+      </div>
+      <div class="card text-center">
+        <div style="font-size:2rem;margin-bottom:var(--space-3)" aria-hidden="true">📊</div>
+        <h4 style="margin-bottom:var(--space-3)">23 Categories</h4>
+        <p style="font-size:0.9rem">The dataset covers 23 skin condition classes used to train and evaluate the classification model.</p>
+      </div>
+      <div class="card text-center">
+        <div style="font-size:2rem;margin-bottom:var(--space-3)" aria-hidden="true">🔬</div>
+        <h4 style="margin-bottom:var(--space-3)">Research Grade</h4>
+        <p style="font-size:0.9rem">Used widely in academic and research settings for skin disease classification experiments.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KEY FEATURES -->
+<section class="section" style="background:var(--color-white);border-top:1px solid var(--color-border)">
+  <div class="container">
+    <div class="section-header">
+      <div class="eyebrow">Platform Features</div>
+      <h2>Key Features</h2>
+    </div>
+    <div class="feature-list" style="max-width:720px;margin:0 auto">
+      <div class="feature-item">
+        <div class="feature-item__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+        </div>
+        <div class="feature-item__text">
+          <strong>Drag-and-drop image upload</strong>
+          <span>Simple, accessible image upload with file type and size validation.</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-item__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/></svg>
+        </div>
+        <div class="feature-item__text">
+          <strong>AI-powered classification</strong>
+          <span>Deep-learning model classifies skin images into 23 supported categories.</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-item__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        </div>
+        <div class="feature-item__text">
+          <strong>Professional results dashboard</strong>
+          <span>Confidence scores, top predictions and educational condition information.</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-item__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </div>
+        <div class="feature-item__text">
+          <strong>Light and dark mode</strong>
+          <span>Accessible theme toggle with preference persistence.</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-item__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+        </div>
+        <div class="feature-item__text">
+          <strong>Fully responsive design</strong>
+          <span>Optimised for desktop, tablet and mobile screens without layout compromise.</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-item__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
+        <div class="feature-item__text">
+          <strong>Downloadable HTML report</strong>
+          <span>Export analysis results as a formatted HTML report for personal reference.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEDICAL DISCLAIMER -->
+<section class="section--sm">
+  <div class="container">
+    <div class="disclaimer" role="note">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <div>
+        <strong>Medical Disclaimer:</strong> TholNalam is an educational and informational platform. It is not a medical diagnostic system, medical device or substitute for professional healthcare advice. All AI predictions must be interpreted alongside professional dermatological evaluation. Always consult a qualified healthcare professional for diagnosis and treatment.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="container">
+    <h2>Try TholNalam Today</h2>
+    <p>Upload a skin image and explore what our AI model identifies.</p>
+    <div style="display:flex;gap:var(--space-4);justify-content:center;flex-wrap:wrap">
+      <a href="upload.html"        class="btn btn--white btn--lg">Analyze Your Skin</a>
+      <a href="skin-conditions.html" class="btn btn--outline-white btn--lg">Browse Conditions</a>
+    </div>
+  </div>
+</div>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <img src="assets/logo/logo-dark.png" alt="TholNalam" class="logo-dark">
+          <img src="assets/logo/logo-light.png" alt="TholNalam" class="logo-light" style="display:none">
+        </div>
+        <p>AI-powered skin image classification for educational insight. Not a medical device.</p>
+      </div>
+      <div>
+        <div class="footer__col-title">Navigate</div>
+        <ul class="footer__links">
+          <li><a href="index.html"           class="footer__link">Home</a></li>
+          <li><a href="how-it-works.html"    class="footer__link">How It Works</a></li>
+          <li><a href="skin-conditions.html" class="footer__link">Skin Conditions</a></li>
+          <li><a href="about.html"           class="footer__link">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Tools</div>
+        <ul class="footer__links">
+          <li><a href="upload.html"  class="footer__link">Upload Image</a></li>
+          <li><a href="faq.html"     class="footer__link">FAQ</a></li>
+          <li><a href="contact.html" class="footer__link">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Legal</div>
+        <ul class="footer__links">
+          <li><a href="privacy.html" class="footer__link">Privacy Policy</a></li>
+          <li><a href="terms.html"   class="footer__link">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 TholNalam. For educational purposes only. Not a medical device.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/theme.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

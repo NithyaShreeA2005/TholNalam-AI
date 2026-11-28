@@ -1,0 +1,147 @@
+/* ============================================================
+   TholNalam – Skin Intelligence
+   responsive.css  –  Breakpoint Overrides
+   ============================================================ */
+
+/* ── Tablet: ≤ 1024px ── */
+@media (max-width: 1024px) {
+  .hero__inner { gap: var(--space-10); }
+  .results-layout { grid-template-columns: 260px 1fr; }
+  .footer__grid { grid-template-columns: 1fr 1fr; gap: var(--space-8); }
+}
+
+/* ── Tablet: ≤ 900px ── */
+@media (max-width: 900px) {
+  .hero__inner { grid-template-columns: 1fr; }
+  .hero__visual { order: -1; }
+  .hero__illustration { max-width: 400px; }
+  .hero { padding: var(--space-16) 0 var(--space-20); }
+
+  .steps { flex-direction: column; }
+  .steps::before { display: none; }
+
+  .mvg-grid { grid-template-columns: 1fr 1fr; }
+
+  .contact-grid { grid-template-columns: 1fr; gap: var(--space-8); }
+
+  .results-layout { grid-template-columns: 1fr; }
+  .results-image-panel { max-width: 320px; margin: 0 auto; }
+
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ── Tablet: ≤ 768px ── */
+@media (max-width: 768px) {
+  :root {
+    --container-pad: 20px;
+    --nav-height: 64px;
+  }
+
+  /* Navigation */
+  .navbar__nav    { display: none; }
+  .navbar__actions .btn { display: none; }
+  .hamburger      { display: flex; }
+
+  /* Typography */
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.625rem; }
+
+  /* Sections */
+  .section    { padding: var(--space-16) 0; }
+  .section--lg { padding: var(--space-20) 0; }
+
+  /* Hero */
+  .hero { padding: var(--space-12) 0 var(--space-16); }
+  .hero__visual { display: none; }
+  .hero__description { max-width: 100%; }
+  .hero__actions { flex-direction: column; align-items: flex-start; }
+  .hero__actions .btn { width: 100%; max-width: 320px; }
+
+  /* Grids → single col */
+  .grid-2  { grid-template-columns: 1fr; }
+  .grid-3  { grid-template-columns: 1fr; }
+  .grid-4  { grid-template-columns: repeat(2, 1fr); }
+  .mvg-grid { grid-template-columns: 1fr; }
+
+  /* Footer */
+  .footer__grid { grid-template-columns: 1fr; gap: var(--space-8); }
+  .footer__bottom { flex-direction: column; text-align: center; }
+
+  /* Upload */
+  .upload-zone { padding: var(--space-10) var(--space-5); }
+
+  /* FAQ */
+  .faq-question { padding: var(--space-4) var(--space-5); font-size: 0.9rem; }
+  .faq-answer-inner { padding: 0 var(--space-5) var(--space-5); font-size: 0.9rem; }
+
+  /* Results */
+  .results-layout { grid-template-columns: 1fr; }
+
+  /* Stat row */
+  .stat-row { gap: var(--space-5); }
+
+  /* Hero indicators */
+  .hero__indicators { gap: var(--space-4); }
+}
+
+/* ── Mobile: ≤ 480px ── */
+@media (max-width: 480px) {
+  :root { --container-pad: 16px; }
+
+  /* Buttons */
+  .btn--lg { padding: 13px 24px; font-size: 0.9375rem; }
+
+  /* Cards */
+  .grid-4 { grid-template-columns: 1fr; }
+
+  /* Upload zone */
+  .upload-zone { padding: var(--space-8) var(--space-4); }
+  .upload-zone__icon { width: 60px; height: 60px; }
+
+  /* Hero */
+  .hero__eyebrow { font-size: 0.6875rem; }
+  .hero__title   { font-size: 1.75rem; }
+
+  /* Analysis screen */
+  .analysis-stage { font-size: 0.875rem; padding: var(--space-3) var(--space-4); }
+
+  /* Confidence score */
+  .confidence-score { font-size: 2rem; }
+  .predicted-condition { font-size: 1.25rem; }
+
+  /* Toast */
+  .toast-container { left: var(--space-4); right: var(--space-4); bottom: var(--space-4); max-width: 100%; }
+
+  /* Policy */
+  .policy-content { padding: var(--space-10) var(--container-pad); }
+
+  /* FAQ */
+  .faq-list { gap: var(--space-2); }
+
+  /* Hero actions */
+  .hero__actions .btn { width: 100%; max-width: 100%; }
+}
+
+/* ── Large Desktop: ≥ 1440px ── */
+@media (min-width: 1440px) {
+  :root {
+    --container-max: 1320px;
+    --container-pad: 40px;
+  }
+  .hero__title { font-size: 3.5rem; }
+}
+
+/* ── Print ── */
+@media print {
+  .navbar, .footer, .cta-band, .btn { display: none; }
+  body { background: #fff; color: #000; }
+  .result-card, .card { border: 1px solid #ccc; page-break-inside: avoid; }
+}
+
+/* -- Upload page two-col ? single col -- */
+@media (max-width: 768px) {
+  .upload-page-grid { grid-template-columns: 1fr !important; }
+  .preview-page-grid { grid-template-columns: 1fr !important; }
+  .upload-page-grid aside, .preview-page-grid aside { order: -1; }
+}

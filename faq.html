@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Frequently asked questions about TholNalam – AI skin disease classification.">
+  <title>FAQ – TholNalam</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container navbar__inner">
+    <a href="index.html" class="navbar__logo" aria-label="TholNalam Home">
+      <img src="assets/logo/logo-light.png" alt="TholNalam" class="logo-light">
+      <img src="assets/logo/logo-dark.png"  alt="TholNalam" class="logo-dark">
+    </a>
+    <ul class="navbar__nav" role="list">
+      <li><a href="index.html"           class="navbar__link">Home</a></li>
+      <li><a href="how-it-works.html"    class="navbar__link">How It Works</a></li>
+      <li><a href="skin-conditions.html" class="navbar__link">Skin Conditions</a></li>
+      <li><a href="about.html"           class="navbar__link">About</a></li>
+    </ul>
+    <div class="navbar__actions">
+      <button class="theme-toggle" aria-label="Toggle theme">
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun"  width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <a href="upload.html" class="btn btn--primary">Get Started</a>
+    </div>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-nav" role="navigation">
+  <a href="index.html"           class="mobile-nav__link">Home</a>
+  <a href="how-it-works.html"    class="mobile-nav__link">How It Works</a>
+  <a href="skin-conditions.html" class="mobile-nav__link">Skin Conditions</a>
+  <a href="about.html"           class="mobile-nav__link">About</a>
+  <div class="mobile-nav__divider"></div>
+  <a href="upload.html" class="btn btn--primary btn--full">Get Started</a>
+</div>
+
+<!-- HERO -->
+<section class="about-hero" aria-labelledby="faq-heading">
+  <div class="container text-center page-enter">
+    <div class="eyebrow" style="display:inline-block;margin-bottom:var(--space-4)">Help &amp; Support</div>
+    <h1 id="faq-heading">Frequently Asked Questions</h1>
+    <p style="font-size:1.0625rem;color:var(--color-text);max-width:580px;margin:var(--space-4) auto 0">
+      Find answers to common questions about TholNalam, the AI classification model and how to interpret your results.
+    </p>
+  </div>
+</section>
+
+<!-- FAQ ACCORDION -->
+<section class="section">
+  <div class="container">
+    <div class="faq-list" role="list">
+
+      <!-- Q1 -->
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" type="button">
+          What is TholNalam?
+          <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          TholNalam is an AI-powered skin image classification platform designed to help users explore possible skin conditions through image analysis. It uses a deep-learning model trained on the DermNet dataset to classify uploaded skin images into 23 supported categories. Our goal is to make skin-health information more accessible through artificial intelligence.
+        </div></div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" type="button">
+          How does skin image analysis work?
+          <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          <p>TholNalam uses a trained deep-learning image classification model to analyse an uploaded skin image. The process involves three steps:</p>
+          <ol>
+            <li>Upload a clear image of the affected skin area.</li>
+            <li>Our AI model processes the image and identifies visual patterns.</li>
+            <li>The platform displays the predicted skin-condition category along with model confidence scores and relevant educational information.</li>
+          </ol>
+          <p>The results are intended for informational purposes and should not replace professional medical evaluation.</p>
+        </div></div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" type="button">
+          Which image formats are supported?
+          <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          <p>TholNalam currently supports <strong>JPG, JPEG and PNG</strong> image formats.</p>
+          <p>For better image analysis:</p>
+          <ul>
+            <li>Upload a clear and well-lit image.</li>
+            <li>Keep the affected skin area in focus.</li>
+            <li>Avoid blurry or excessively edited photographs.</li>
+            <li>Ensure the affected area is clearly visible.</li>
+            <li>Avoid filters, beauty effects and unnecessary image compression.</li>
+          </ul>
+          <p>Image quality can influence the model's classification output.</p>
+        </div></div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" type="button">
+          What skin conditions can TholNalam classify?
+          <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          <p>TholNalam supports <strong>23 skin-condition categories</strong> based on its DermNet training dataset. The platform uses an image classification model to identify which supported category most closely matches the visual patterns in the uploaded image.</p>
+          <p>The complete list of supported categories is available on our <a href="skin-conditions.html">Skin Conditions page</a>.</p>
+          <p>Please note that the model may not recognise every skin condition, and its predictions are not confirmed medical diagnoses.</p>
+        </div></div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" type="button">
+          Is the prediction a medical diagnosis?
+          <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          <p><strong>No.</strong> TholNalam is an AI-assisted skin image classification tool, not a medical diagnostic system.</p>
+          <p>Its predictions are generated by a machine-learning model and may contain errors or uncertainty. A high model confidence score does not guarantee that a particular condition is present.</p>
+          <p>Always consult a qualified dermatologist or healthcare professional for proper diagnosis, treatment and medical advice.</p>
+        </div></div>
+      </div>
+
+      <!-- Q6 -->
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" type="button">
+          Is my uploaded image stored or shared?
+          <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          <p>Uploaded images are processed according to the platform's configured data-handling and privacy policies.</p>
+          <p>We aim to protect user privacy and limit access to uploaded images. However, image retention, storage and deletion depend on the actual backend implementation.</p>
+          <p>Please refer to our <a href="privacy.html">Privacy Policy</a> for details about image processing, data retention, access and deletion.</p>
+          <p>Do not upload identifiable or sensitive photographs unless you understand and accept the applicable privacy policy.</p>
+        </div></div>
+      </div>
+
+      <!-- Q7 -->
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" type="button">
+          What should I do if I receive an uncertain result?
+          <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          <p>AI predictions are not always reliable. Image quality, lighting, visual similarity between conditions and limitations in the training dataset can affect classification results.</p>
+          <p>If the result is uncertain or does not match your concerns:</p>
+          <ul>
+            <li>Try uploading a clearer image.</li>
+            <li>Avoid relying on a single AI prediction.</li>
+            <li>Do not self-medicate based on the result.</li>
+            <li>Consult a qualified dermatologist for further evaluation.</li>
+          </ul>
+          <p>If you notice a rapidly changing, bleeding, painful or otherwise concerning skin lesion, seek professional medical assessment rather than waiting for another AI prediction.</p>
+        </div></div>
+      </div>
+
+      <!-- Q8 -->
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" type="button">
+          Does TholNalam work for all skin tones?
+          <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          <p>TholNalam aims to support skin-image classification across diverse skin tones.</p>
+          <p>However, AI model performance can vary depending on the representation of different skin tones and conditions in the training dataset. We do not claim equal accuracy across all skin tones without appropriate validation.</p>
+          <p>We aim to improve inclusivity through diverse data representation and further model evaluation.</p>
+        </div></div>
+      </div>
+
+      <!-- Q9 -->
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" type="button">
+          How accurate is the TholNalam AI model?
+          <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          <p>The model's performance depends on its training data, image quality and the skin-condition category being evaluated.</p>
+          <p>We assess model performance using appropriate evaluation metrics such as accuracy, precision, recall, F1-score and a confusion matrix.</p>
+          <p>Model confidence scores represent the model's estimated confidence in its predictions. They should not be interpreted as the probability that a user has a particular disease.</p>
+          <p>Actual evaluation results should be published only after testing on an appropriate independent test dataset.</p>
+        </div></div>
+      </div>
+
+      <!-- Q10 -->
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" type="button">
+          Can I use TholNalam instead of visiting a dermatologist?
+          <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><div class="faq-answer-inner">
+          <p><strong>No.</strong> TholNalam is designed to provide AI-assisted informational insights, not replace dermatologists or other qualified healthcare professionals.</p>
+          <p>A dermatologist can evaluate symptoms, medical history and clinical findings that an image-classification model cannot fully assess.</p>
+          <p>Please seek professional medical advice for diagnosis and treatment decisions.</p>
+        </div></div>
+      </div>
+
+    </div><!-- /faq-list -->
+  </div>
+</section>
+
+<!-- CONTACT CTA -->
+<section class="section--sm" style="background:var(--color-white);border-top:1px solid var(--color-border)">
+  <div class="container text-center">
+    <h2 style="font-size:1.5rem;margin-bottom:var(--space-3)">Still have questions?</h2>
+    <p style="color:var(--color-text);margin-bottom:var(--space-6)">Our team is here to help. Reach out through the contact page.</p>
+    <a href="contact.html" class="btn btn--primary btn--lg">Contact Us</a>
+  </div>
+</section>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <img src="assets/logo/logo-dark.png" alt="TholNalam" class="logo-dark">
+          <img src="assets/logo/logo-light.png" alt="TholNalam" class="logo-light" style="display:none">
+        </div>
+        <p>AI-powered skin image classification for educational insight. Not a medical device.</p>
+      </div>
+      <div>
+        <div class="footer__col-title">Navigate</div>
+        <ul class="footer__links">
+          <li><a href="index.html"           class="footer__link">Home</a></li>
+          <li><a href="how-it-works.html"    class="footer__link">How It Works</a></li>
+          <li><a href="skin-conditions.html" class="footer__link">Skin Conditions</a></li>
+          <li><a href="about.html"           class="footer__link">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Support</div>
+        <ul class="footer__links">
+          <li><a href="faq.html"     class="footer__link">FAQ</a></li>
+          <li><a href="contact.html" class="footer__link">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">Legal</div>
+        <ul class="footer__links">
+          <li><a href="privacy.html" class="footer__link">Privacy Policy</a></li>
+          <li><a href="terms.html"   class="footer__link">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 TholNalam. For educational purposes only. Not a medical device.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/theme.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/main.js"></script>
+<script src="js/faq.js"></script>
+</body>
+</html>

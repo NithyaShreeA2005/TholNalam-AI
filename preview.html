@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Preview your uploaded skin image before AI analysis.">
+  <title>Image Preview – TholNalam</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container navbar__inner">
+    <a href="index.html" class="navbar__logo" aria-label="TholNalam Home">
+      <img src="assets/logo/logo-light.png" alt="TholNalam" class="logo-light">
+      <img src="assets/logo/logo-dark.png"  alt="TholNalam" class="logo-dark">
+    </a>
+    <ul class="navbar__nav" role="list">
+      <li><a href="index.html"           class="navbar__link">Home</a></li>
+      <li><a href="how-it-works.html"    class="navbar__link">How It Works</a></li>
+      <li><a href="skin-conditions.html" class="navbar__link">Skin Conditions</a></li>
+      <li><a href="about.html"           class="navbar__link">About</a></li>
+    </ul>
+    <div class="navbar__actions">
+      <button class="theme-toggle" aria-label="Toggle theme">
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun"  width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+    </div>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-nav" role="navigation">
+  <a href="index.html" class="mobile-nav__link">Home</a>
+  <a href="upload.html" class="mobile-nav__link">Upload Image</a>
+</div>
+
+<main style="min-height:calc(100vh - var(--nav-height));background:var(--gradient-hero);padding:var(--space-16) 0 var(--space-20)">
+  <div class="container" style="max-width:900px">
+    <!-- Breadcrumb -->
+    <nav aria-label="Breadcrumb" style="margin-bottom:var(--space-6)">
+      <ol style="display:flex;gap:var(--space-2);font-size:0.875rem;color:var(--color-text-muted);list-style:none">
+        <li><a href="index.html" style="color:var(--color-primary)">Home</a></li>
+        <li style="margin:0 4px">/</li>
+        <li><a href="upload.html" style="color:var(--color-primary)">Upload</a></li>
+        <li style="margin:0 4px">/</li>
+        <li style="color:var(--color-text-dark);font-weight:600">Preview</li>
+      </ol>
+    </nav>
+
+    <!-- No image state -->
+    <div id="noImageState" class="hidden" style="text-align:center;padding:var(--space-16)">
+      <div style="font-size:4rem;margin-bottom:var(--space-5)">📷</div>
+      <h2>No Image Found</h2>
+      <p style="color:var(--color-text);margin-bottom:var(--space-6)">Please upload an image first to preview it here.</p>
+      <a href="upload.html" class="btn btn--primary btn--lg">Upload an Image</a>
+    </div>
+
+    <!-- Preview state -->
+    <div id="previewState" class="page-enter">
+      <h1 style="font-size:1.75rem;margin-bottom:var(--space-2)">Image Preview</h1>
+      <p style="color:var(--color-text);margin-bottom:var(--space-8)">Review your image before submitting it for AI analysis.</p>
+
+      <div class="preview-page-grid" style="display:grid;grid-template-columns:1fr 300px;gap:var(--space-8);align-items:start">
+        <!-- Image panel -->
+        <div>
+          <div style="background:var(--color-white);border:1px solid var(--color-border);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-card)">
+            <img id="previewImg" src="" alt="Uploaded skin image for analysis" style="width:100%;max-height:460px;object-fit:contain;display:block;background:var(--color-bg)">
+          </div>
+
+          <!-- Image quality banner -->
+          <div style="display:flex;align-items:center;gap:var(--space-3);margin-top:var(--space-4);padding:var(--space-4);background:rgba(34,197,94,0.06);border:1px solid rgba(34,197,94,0.25);border-radius:var(--radius-sm)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <span style="font-size:0.875rem;color:var(--color-text)">Image loaded successfully. Ready for analysis.</span>
+          </div>
+
+          <!-- Action buttons -->
+          <div style="display:flex;gap:var(--space-3);margin-top:var(--space-5);flex-wrap:wrap">
+            <button id="replaceBtn" class="btn btn--ghost" type="button">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M23 4v6h-6"/><path d="M1 20v-6h6"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+              Replace Image
+            </button>
+            <button id="removeBtn" class="btn btn--danger" type="button">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg>
+              Remove Image
+            </button>
+            <input type="file" id="replaceInput" accept=".jpg,.jpeg,.png,image/jpeg,image/png" class="sr-only" aria-label="Replace image">
+          </div>
+        </div>
+
+        <!-- Info + Confirm column -->
+        <aside>
+          <div class="card" style="margin-bottom:var(--space-5)">
+            <h3 style="font-size:1rem;margin-bottom:var(--space-4)">Image Information</h3>
+            <dl style="display:flex;flex-direction:column;gap:var(--space-3)">
+              <div style="display:flex;justify-content:space-between;font-size:0.875rem">
+                <dt style="color:var(--color-text-muted)">File name</dt>
+                <dd id="imgName" style="color:var(--color-text-dark);font-weight:600;text-align:right;max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">—</dd>
+              </div>
+              <div style="display:flex;justify-content:space-between;font-size:0.875rem">
+                <dt style="color:var(--color-text-muted)">Size</dt>
+                <dd id="imgSize" style="color:var(--color-text-dark);font-weight:600">—</dd>
+              </div>
+              <div style="display:flex;justify-content:space-between;font-size:0.875rem">
+                <dt style="color:var(--color-text-muted)">Format</dt>
+                <dd id="imgType" style="color:var(--color-text-dark);font-weight:600">—</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="card" style="margin-bottom:var(--space-5)">
+            <h3 style="font-size:0.9rem;margin-bottom:var(--space-3);color:var(--color-text-dark)">Before You Proceed</h3>
+            <ul style="display:flex;flex-direction:column;gap:var(--space-2)">
+              <li style="display:flex;gap:var(--space-2);font-size:0.8125rem;color:var(--color-text)"><span style="color:var(--color-primary);flex-shrink:0">•</span>Is the skin area clearly visible?</li>
+              <li style="display:flex;gap:var(--space-2);font-size:0.8125rem;color:var(--color-text)"><span style="color:var(--color-primary);flex-shrink:0">•</span>Is the image well-lit and in focus?</li>
+              <li style="display:flex;gap:var(--space-2);font-size:0.8125rem;color:var(--color-text)"><span style="color:var(--color-primary);flex-shrink:0">•</span>Have you avoided filters or effects?</li>
+            </ul>
+          </div>
+
+          <button id="confirmBtn" class="btn btn--primary btn--full btn--lg" type="button">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            Confirm &amp; Analyze
+          </button>
+
+          <div class="disclaimer" style="margin-top:var(--space-4)" role="note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <span style="font-size:0.75rem">Results are AI-generated and not a medical diagnosis.</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="js/theme.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/main.js"></script>
+<script src="js/preview.js"></script>
+</body>
+</html>

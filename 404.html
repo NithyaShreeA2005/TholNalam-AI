@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Page not found – TholNalam">
+  <title>404 – Page Not Found – TholNalam</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container navbar__inner">
+    <a href="index.html" class="navbar__logo" aria-label="TholNalam Home">
+      <img src="assets/logo/logo-light.png" alt="TholNalam" class="logo-light">
+      <img src="assets/logo/logo-dark.png"  alt="TholNalam" class="logo-dark">
+    </a>
+    <div class="navbar__actions">
+      <button class="theme-toggle" aria-label="Toggle theme">
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun"  width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<main class="error-page" aria-labelledby="error-heading">
+  <div class="page-enter">
+    <div class="error-page__code" aria-hidden="true">404</div>
+    <h1 id="error-heading" class="error-page__title">Page Not Found</h1>
+    <p class="error-page__desc">The page you're looking for doesn't exist or may have been moved. Let's get you back on track.</p>
+    <div style="display:flex;gap:var(--space-4);justify-content:center;flex-wrap:wrap">
+      <a href="index.html"  class="btn btn--primary btn--lg">Go to Home</a>
+      <a href="upload.html" class="btn btn--secondary btn--lg">Analyze Skin</a>
+    </div>
+    <div style="margin-top:var(--space-10);display:flex;gap:var(--space-6);flex-wrap:wrap;justify-content:center">
+      <a href="how-it-works.html"    style="font-size:0.9rem;color:var(--color-text)">How It Works</a>
+      <a href="skin-conditions.html" style="font-size:0.9rem;color:var(--color-text)">Skin Conditions</a>
+      <a href="faq.html"             style="font-size:0.9rem;color:var(--color-text)">FAQ</a>
+      <a href="contact.html"         style="font-size:0.9rem;color:var(--color-text)">Contact Us</a>
+    </div>
+  </div>
+</main>
+
+<script src="js/theme.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
