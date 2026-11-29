@@ -1,0 +1,19 @@
+# TholNalam – Backend Dependencies
+# Install with:  pip install -r requirements.txt
+
+# Web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12   # required by FastAPI for UploadFile
+
+# ML – use the version that matches your CUDA/cuDNN if you have a GPU
+# CPU-only (Windows):
+tensorflow==2.17.0
+# If you have CUDA 12.x, replace the line above with:
+# tensorflow[and-cuda]==2.17.0
+
+# Image processing (Pillow is likely already installed)
+Pillow>=10.0.0
+
+# Numerics (installed as TF dep, listed for explicitness)
+numpy>=1.24.0
