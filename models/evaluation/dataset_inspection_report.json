@@ -1,0 +1,669 @@
+{
+  "passed_class_check": true,
+  "train": {
+    "split": "TRAIN",
+    "path": "C:\\Users\\USER\\Downloads\\dermnet\\train",
+    "num_classes": 23,
+    "class_names": [
+      "Acne and Rosacea Photos",
+      "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+      "Atopic Dermatitis Photos",
+      "Bullous Disease Photos",
+      "Cellulitis Impetigo and other Bacterial Infections",
+      "Eczema Photos",
+      "Exanthems and Drug Eruptions",
+      "Hair Loss Photos Alopecia and other Hair Diseases",
+      "Herpes HPV and other STDs Photos",
+      "Light Diseases and Disorders of Pigmentation",
+      "Lupus and other Connective Tissue diseases",
+      "Melanoma Skin Cancer Nevi and Moles",
+      "Nail Fungus and other Nail Disease",
+      "Poison Ivy Photos and other Contact Dermatitis",
+      "Psoriasis pictures Lichen Planus and related diseases",
+      "Scabies Lyme Disease and other Infestations and Bites",
+      "Seborrheic Keratoses and other Benign Tumors",
+      "Systemic Disease",
+      "Tinea Ringworm Candidiasis and other Fungal Infections",
+      "Urticaria Hives",
+      "Vascular Tumors",
+      "Vasculitis Photos",
+      "Warts Molluscum and other Viral Infections"
+    ],
+    "non_dir_entries_at_root": [],
+    "total_files": 15557,
+    "total_valid_images": 15557,
+    "class_file_counts": {
+      "Acne and Rosacea Photos": 840,
+      "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions": 1149,
+      "Atopic Dermatitis Photos": 489,
+      "Bullous Disease Photos": 448,
+      "Cellulitis Impetigo and other Bacterial Infections": 288,
+      "Eczema Photos": 1235,
+      "Exanthems and Drug Eruptions": 404,
+      "Hair Loss Photos Alopecia and other Hair Diseases": 239,
+      "Herpes HPV and other STDs Photos": 405,
+      "Light Diseases and Disorders of Pigmentation": 568,
+      "Lupus and other Connective Tissue diseases": 420,
+      "Melanoma Skin Cancer Nevi and Moles": 463,
+      "Nail Fungus and other Nail Disease": 1040,
+      "Poison Ivy Photos and other Contact Dermatitis": 260,
+      "Psoriasis pictures Lichen Planus and related diseases": 1405,
+      "Scabies Lyme Disease and other Infestations and Bites": 431,
+      "Seborrheic Keratoses and other Benign Tumors": 1371,
+      "Systemic Disease": 606,
+      "Tinea Ringworm Candidiasis and other Fungal Infections": 1300,
+      "Urticaria Hives": 212,
+      "Vascular Tumors": 482,
+      "Vasculitis Photos": 416,
+      "Warts Molluscum and other Viral Infections": 1086
+    },
+    "class_valid_counts": {
+      "Acne and Rosacea Photos": 840,
+      "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions": 1149,
+      "Atopic Dermatitis Photos": 489,
+      "Bullous Disease Photos": 448,
+      "Cellulitis Impetigo and other Bacterial Infections": 288,
+      "Eczema Photos": 1235,
+      "Exanthems and Drug Eruptions": 404,
+      "Hair Loss Photos Alopecia and other Hair Diseases": 239,
+      "Herpes HPV and other STDs Photos": 405,
+      "Light Diseases and Disorders of Pigmentation": 568,
+      "Lupus and other Connective Tissue diseases": 420,
+      "Melanoma Skin Cancer Nevi and Moles": 463,
+      "Nail Fungus and other Nail Disease": 1040,
+      "Poison Ivy Photos and other Contact Dermatitis": 260,
+      "Psoriasis pictures Lichen Planus and related diseases": 1405,
+      "Scabies Lyme Disease and other Infestations and Bites": 431,
+      "Seborrheic Keratoses and other Benign Tumors": 1371,
+      "Systemic Disease": 606,
+      "Tinea Ringworm Candidiasis and other Fungal Infections": 1300,
+      "Urticaria Hives": 212,
+      "Vascular Tumors": 482,
+      "Vasculitis Photos": 416,
+      "Warts Molluscum and other Viral Infections": 1086
+    },
+    "corrupted_count": 0,
+    "corrupted_files": [],
+    "unsupported_count": 0,
+    "unsupported_files": [],
+    "format_mismatch_count": 0,
+    "format_mismatches": [],
+    "extensions_seen": {
+      ".jpg": 15557
+    },
+    "color_modes_seen": {
+      "RGB": 15557
+    },
+    "intra_duplicate_groups": 632,
+    "intra_duplicate_extra_files": 664,
+    "sample_intra_duplicates": [
+      [
+        "Acne and Rosacea Photos/07Acne081101.jpg",
+        "Acne and Rosacea Photos/acne-cystic-12.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/07PerioralDermq.jpg",
+        "Acne and Rosacea Photos/perioral-dermatitis-32.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/07PerlecheAccutane.jpg",
+        "Acne and Rosacea Photos/acne-cystic-43.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/07SteroidRosacea43.jpg",
+        "Acne and Rosacea Photos/rosacea-steroid-8.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/08PerioralDerm0203.jpg",
+        "Acne and Rosacea Photos/perioral-dermatitis-35.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/08PerioralDerm1.jpg",
+        "Acne and Rosacea Photos/perioral-dermatitis-43.jpg",
+        "Acne and Rosacea Photos/perioral-dermatitis-47.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/23VesselsNose.jpg",
+        "Vascular Tumors/telangiectasias-15.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/acne-closed-comedo-003.jpg",
+        "Acne and Rosacea Photos/acne-open-comedo-14.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/acne-cystic-11.jpg",
+        "Acne and Rosacea Photos/acne-pustular-18.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/acne-cystic-13.jpg",
+        "Acne and Rosacea Photos/acne-pustular-3.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/acne-cystic-18.jpg",
+        "Acne and Rosacea Photos/acne-pustular-6.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/acne-cystic-2.jpg",
+        "Eczema Photos/eczema-hand-16.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/acne-cystic-20.jpg",
+        "Acne and Rosacea Photos/acne-pustular-7.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/acne-excoriated-1.jpg",
+        "Acne and Rosacea Photos/acne-excoriated-2.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/acne-open-comedo-12.jpg",
+        "Seborrheic Keratoses and other Benign Tumors/07GiantComedone.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/acne-open-comedo-7.jpg",
+        "Acne and Rosacea Photos/ComedonesEars-1.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/acne-open-comedo-9.jpg",
+        "Acne and Rosacea Photos/Comedones-Ears.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/fordyce-spots-lip.jpg",
+        "Acne and Rosacea Photos/sebaceous-glands-upper-lip-2.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/gram-negative-folliculitis-1.jpg",
+        "Cellulitis Impetigo and other Bacterial Infections/Folliculitis-Gram-Negative-1.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/hidradenitis-suppurativa-24.jpg",
+        "Acne and Rosacea Photos/hidradenitis-suppurativa-32.jpg"
+      ]
+    ],
+    "imbalance": {
+      "min_valid_count": 212,
+      "min_classes": [
+        "Urticaria Hives"
+      ],
+      "max_valid_count": 1405,
+      "max_classes": [
+        "Psoriasis pictures Lichen Planus and related diseases"
+      ],
+      "mean_valid_count": 676.39,
+      "imbalance_ratio_max_to_min": 6.63
+    }
+  },
+  "test": {
+    "split": "TEST",
+    "path": "C:\\Users\\USER\\Downloads\\dermnet\\test",
+    "num_classes": 23,
+    "class_names": [
+      "Acne and Rosacea Photos",
+      "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+      "Atopic Dermatitis Photos",
+      "Bullous Disease Photos",
+      "Cellulitis Impetigo and other Bacterial Infections",
+      "Eczema Photos",
+      "Exanthems and Drug Eruptions",
+      "Hair Loss Photos Alopecia and other Hair Diseases",
+      "Herpes HPV and other STDs Photos",
+      "Light Diseases and Disorders of Pigmentation",
+      "Lupus and other Connective Tissue diseases",
+      "Melanoma Skin Cancer Nevi and Moles",
+      "Nail Fungus and other Nail Disease",
+      "Poison Ivy Photos and other Contact Dermatitis",
+      "Psoriasis pictures Lichen Planus and related diseases",
+      "Scabies Lyme Disease and other Infestations and Bites",
+      "Seborrheic Keratoses and other Benign Tumors",
+      "Systemic Disease",
+      "Tinea Ringworm Candidiasis and other Fungal Infections",
+      "Urticaria Hives",
+      "Vascular Tumors",
+      "Vasculitis Photos",
+      "Warts Molluscum and other Viral Infections"
+    ],
+    "non_dir_entries_at_root": [],
+    "total_files": 4002,
+    "total_valid_images": 4002,
+    "class_file_counts": {
+      "Acne and Rosacea Photos": 312,
+      "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions": 288,
+      "Atopic Dermatitis Photos": 123,
+      "Bullous Disease Photos": 113,
+      "Cellulitis Impetigo and other Bacterial Infections": 73,
+      "Eczema Photos": 309,
+      "Exanthems and Drug Eruptions": 101,
+      "Hair Loss Photos Alopecia and other Hair Diseases": 60,
+      "Herpes HPV and other STDs Photos": 102,
+      "Light Diseases and Disorders of Pigmentation": 143,
+      "Lupus and other Connective Tissue diseases": 105,
+      "Melanoma Skin Cancer Nevi and Moles": 116,
+      "Nail Fungus and other Nail Disease": 261,
+      "Poison Ivy Photos and other Contact Dermatitis": 65,
+      "Psoriasis pictures Lichen Planus and related diseases": 352,
+      "Scabies Lyme Disease and other Infestations and Bites": 108,
+      "Seborrheic Keratoses and other Benign Tumors": 343,
+      "Systemic Disease": 152,
+      "Tinea Ringworm Candidiasis and other Fungal Infections": 325,
+      "Urticaria Hives": 53,
+      "Vascular Tumors": 121,
+      "Vasculitis Photos": 105,
+      "Warts Molluscum and other Viral Infections": 272
+    },
+    "class_valid_counts": {
+      "Acne and Rosacea Photos": 312,
+      "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions": 288,
+      "Atopic Dermatitis Photos": 123,
+      "Bullous Disease Photos": 113,
+      "Cellulitis Impetigo and other Bacterial Infections": 73,
+      "Eczema Photos": 309,
+      "Exanthems and Drug Eruptions": 101,
+      "Hair Loss Photos Alopecia and other Hair Diseases": 60,
+      "Herpes HPV and other STDs Photos": 102,
+      "Light Diseases and Disorders of Pigmentation": 143,
+      "Lupus and other Connective Tissue diseases": 105,
+      "Melanoma Skin Cancer Nevi and Moles": 116,
+      "Nail Fungus and other Nail Disease": 261,
+      "Poison Ivy Photos and other Contact Dermatitis": 65,
+      "Psoriasis pictures Lichen Planus and related diseases": 352,
+      "Scabies Lyme Disease and other Infestations and Bites": 108,
+      "Seborrheic Keratoses and other Benign Tumors": 343,
+      "Systemic Disease": 152,
+      "Tinea Ringworm Candidiasis and other Fungal Infections": 325,
+      "Urticaria Hives": 53,
+      "Vascular Tumors": 121,
+      "Vasculitis Photos": 105,
+      "Warts Molluscum and other Viral Infections": 272
+    },
+    "corrupted_count": 0,
+    "corrupted_files": [],
+    "unsupported_count": 0,
+    "unsupported_files": [],
+    "format_mismatch_count": 0,
+    "format_mismatches": [],
+    "extensions_seen": {
+      ".jpg": 4002
+    },
+    "color_modes_seen": {
+      "RGB": 4002
+    },
+    "intra_duplicate_groups": 52,
+    "intra_duplicate_extra_files": 52,
+    "sample_intra_duplicates": [
+      [
+        "Acne and Rosacea Photos/acne-closed-comedo-003.jpg",
+        "Acne and Rosacea Photos/acne-open-comedo-14.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/acne-open-comedo-7.jpg",
+        "Acne and Rosacea Photos/ComedonesEars-1.jpg"
+      ],
+      [
+        "Acne and Rosacea Photos/milia-3.jpg",
+        "Light Diseases and Disorders of Pigmentation/milia-3.jpg"
+      ],
+      [
+        "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-38.jpg",
+        "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/metastasis-30.jpg"
+      ],
+      [
+        "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/bowens-disease-51.jpg",
+        "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/bowens-disease-82.jpg"
+      ],
+      [
+        "Atopic Dermatitis Photos/03DermatitisLids1.jpg",
+        "Eczema Photos/03DermatitisLids1.jpg"
+      ],
+      [
+        "Atopic Dermatitis Photos/05hyperkeratosis01010.jpg",
+        "Eczema Photos/05hyperkeratosis01010.jpg"
+      ],
+      [
+        "Eczema Photos/03dermatitisDrug1122051.jpg",
+        "Exanthems and Drug Eruptions/drug-eruptions-22.jpg"
+      ],
+      [
+        "Eczema Photos/03DermatitisLeg.jpg",
+        "Eczema Photos/eczema-arms-6.jpg"
+      ],
+      [
+        "Eczema Photos/eczema-chronic-29.jpg",
+        "Eczema Photos/eczema-nummular-11.jpg"
+      ],
+      [
+        "Eczema Photos/lichen-simplex-chronicus-172.jpg",
+        "Eczema Photos/lichen-simplex-chronicus-176.jpg"
+      ],
+      [
+        "Exanthems and Drug Eruptions/enterovirus-8.jpg",
+        "Exanthems and Drug Eruptions/viral-exanthems-84.jpg"
+      ],
+      [
+        "Hair Loss Photos Alopecia and other Hair Diseases/acne-keloidalis-46.jpg",
+        "Hair Loss Photos Alopecia and other Hair Diseases/folliculitis-decalvans-15.jpg"
+      ],
+      [
+        "Hair Loss Photos Alopecia and other Hair Diseases/alopecia-areata-22.jpg",
+        "Nail Fungus and other Nail Disease/alopecia-areata-22.jpg"
+      ],
+      [
+        "Hair Loss Photos Alopecia and other Hair Diseases/alopecia-areata-23.jpg",
+        "Nail Fungus and other Nail Disease/alopecia-areata-23.jpg"
+      ],
+      [
+        "Hair Loss Photos Alopecia and other Hair Diseases/alopecia-areata-33.jpg",
+        "Nail Fungus and other Nail Disease/alopecia-areata-33.jpg"
+      ],
+      [
+        "Hair Loss Photos Alopecia and other Hair Diseases/alopecia-areata-52.jpg",
+        "Nail Fungus and other Nail Disease/alopecia-areata-52.jpg"
+      ],
+      [
+        "Hair Loss Photos Alopecia and other Hair Diseases/alopecia-areata-55.jpg",
+        "Nail Fungus and other Nail Disease/alopecia-areata-55.jpg"
+      ],
+      [
+        "Hair Loss Photos Alopecia and other Hair Diseases/alopecia-areata-8.jpg",
+        "Nail Fungus and other Nail Disease/alopecia-areata-8.jpg"
+      ],
+      [
+        "Hair Loss Photos Alopecia and other Hair Diseases/alopecia-areata-94.jpg",
+        "Nail Fungus and other Nail Disease/alopecia-areata-94.jpg"
+      ]
+    ],
+    "imbalance": {
+      "min_valid_count": 53,
+      "min_classes": [
+        "Urticaria Hives"
+      ],
+      "max_valid_count": 352,
+      "max_classes": [
+        "Psoriasis pictures Lichen Planus and related diseases"
+      ],
+      "mean_valid_count": 174.0,
+      "imbalance_ratio_max_to_min": 6.64
+    }
+  },
+  "comparison": {
+    "exact_class_match": true,
+    "train_num_classes": 23,
+    "test_num_classes": 23,
+    "missing_in_test": [],
+    "additional_in_test": [],
+    "train_test_exact_md5_overlap_count": 541,
+    "same_class_overlap_count": 408,
+    "cross_class_overlap_count": 133,
+    "sample_overlap": [
+      {
+        "md5": "004dfbb94f3e344a7b69181da3a5d907",
+        "train_paths": [
+          "Warts Molluscum and other Viral Infections/warts-cryotherapy-10.jpg"
+        ],
+        "test_paths": [
+          "Warts Molluscum and other Viral Infections/warts-cryotherapy-7.jpg"
+        ]
+      },
+      {
+        "md5": "0128dbf92366fed40f34f3be2ce2fef3",
+        "train_paths": [
+          "Hair Loss Photos Alopecia and other Hair Diseases/alopecia-areata-90.jpg"
+        ],
+        "test_paths": [
+          "Nail Fungus and other Nail Disease/alopecia-areata-90.jpg"
+        ]
+      },
+      {
+        "md5": "01c4e506e7c2ce14c268690d8839b4e1",
+        "train_paths": [
+          "Acne and Rosacea Photos/rosacea-50.jpg"
+        ],
+        "test_paths": [
+          "Acne and Rosacea Photos/rosacea-50.jpg"
+        ]
+      },
+      {
+        "md5": "01d3e83c83b854942f596b26b914086e",
+        "train_paths": [
+          "Acne and Rosacea Photos/perioral-dermatitis-22.jpg"
+        ],
+        "test_paths": [
+          "Acne and Rosacea Photos/perioral-dermatitis-22.jpg"
+        ]
+      },
+      {
+        "md5": "01e8f1e2236e4e7b9f71624b4383d074",
+        "train_paths": [
+          "Acne and Rosacea Photos/rosacea-32.jpg"
+        ],
+        "test_paths": [
+          "Acne and Rosacea Photos/rosacea-32.jpg"
+        ]
+      },
+      {
+        "md5": "021e7918ca3f8e164e7c81f50682646b",
+        "train_paths": [
+          "Acne and Rosacea Photos/rosacea-118.jpg"
+        ],
+        "test_paths": [
+          "Acne and Rosacea Photos/rosacea-118.jpg"
+        ]
+      },
+      {
+        "md5": "0241f6c5efd12e39127cb74c7084ed59",
+        "train_paths": [
+          "Acne and Rosacea Photos/acne-pustular-8.jpg"
+        ],
+        "test_paths": [
+          "Acne and Rosacea Photos/acne-pustular-8.jpg"
+        ]
+      },
+      {
+        "md5": "02812cd2786a4bb0f136fb23026a30df",
+        "train_paths": [
+          "Eczema Photos/eczema-trunk-generalized-36.jpg"
+        ],
+        "test_paths": [
+          "Eczema Photos/eczema-subacute-15.jpg"
+        ]
+      },
+      {
+        "md5": "02e52a68a73170950e97e89ce090b213",
+        "train_paths": [
+          "Acne and Rosacea Photos/perioral-dermatitis-2.jpg"
+        ],
+        "test_paths": [
+          "Acne and Rosacea Photos/perioral-dermatitis-2.jpg"
+        ]
+      },
+      {
+        "md5": "03112e3cafb1658a5b1ae2aedf28a6e0",
+        "train_paths": [
+          "Bullous Disease Photos/grovers-disease-36.jpg"
+        ],
+        "test_paths": [
+          "Bullous Disease Photos/grovers-disease-2.jpg"
+        ]
+      },
+      {
+        "md5": "04d206cdef029977d29eda92aa63b777",
+        "train_paths": [
+          "Nail Fungus and other Nail Disease/alopecia-areata-92.jpg"
+        ],
+        "test_paths": [
+          "Hair Loss Photos Alopecia and other Hair Diseases/alopecia-areata-92.jpg"
+        ]
+      },
+      {
+        "md5": "05e0862d900bd9075a8993a61de4ac97",
+        "train_paths": [
+          "Psoriasis pictures Lichen Planus and related diseases/pityriasis-rosea-114.jpg"
+        ],
+        "test_paths": [
+          "Psoriasis pictures Lichen Planus and related diseases/pityriasis-rosea-139.jpg"
+        ]
+      },
+      {
+        "md5": "05f9fc21b66786591c4b371b92ab78af",
+        "train_paths": [
+          "Acne and Rosacea Photos/rosacea-3.jpg"
+        ],
+        "test_paths": [
+          "Acne and Rosacea Photos/rosacea-3.jpg"
+        ]
+      },
+      {
+        "md5": "0639a79b2910351232e76f6584e24138",
+        "train_paths": [
+          "Melanoma Skin Cancer Nevi and Moles/spitz-nevus-1.jpg"
+        ],
+        "test_paths": [
+          "Warts Molluscum and other Viral Infections/warts-common-20.jpg"
+        ]
+      },
+      {
+        "md5": "06a4058703e7f74a7199240ca7c1b5b4",
+        "train_paths": [
+          "Acne and Rosacea Photos/rosacea-nose-6.jpg"
+        ],
+        "test_paths": [
+          "Acne and Rosacea Photos/rosacea-nose-6.jpg"
+        ]
+      },
+      {
+        "md5": "06b37aad9c2993589d5e39f6bb04fc0e",
+        "train_paths": [
+          "Nail Fungus and other Nail Disease/onychogryphosis-2.jpg"
+        ],
+        "test_paths": [
+          "Nail Fungus and other Nail Disease/onychogryphosis-1.jpg"
+        ]
+      },
+      {
+        "md5": "06dba3a6c2fefff8bd3168203020d2c5",
+        "train_paths": [
+          "Acne and Rosacea Photos/Hidradenitis-Suppurativa-Areola-2.jpg"
+        ],
+        "test_paths": [
+          "Acne and Rosacea Photos/Hidradenitis-Suppurativa-Areola-2.jpg"
+        ]
+      },
+      {
+        "md5": "079044605ff20f1f69d29625fb88f139",
+        "train_paths": [
+          "Tinea Ringworm Candidiasis and other Fungal Infections/03ContactDerm040127.jpg"
+        ],
+        "test_paths": [
+          "Tinea Ringworm Candidiasis and other Fungal Infections/perleche-785.jpg"
+        ]
+      },
+      {
+        "md5": "07fdca186f20da5c61f1158d3b076df4",
+        "train_paths": [
+          "Eczema Photos/eczema-ears-6.jpg"
+        ],
+        "test_paths": [
+          "Eczema Photos/eczema-impetiginized-9.jpg"
+        ]
+      },
+      {
+        "md5": "083fac0ca56f8bb4b25b3657afffad60",
+        "train_paths": [
+          "Bullous Disease Photos/pemphigus-99.jpg"
+        ],
+        "test_paths": [
+          "Bullous Disease Photos/pemphigus-12.jpg"
+        ]
+      },
+      {
+        "md5": "08496e61112a3cf4960fcc66d19909e0",
+        "train_paths": [
+          "Nail Fungus and other Nail Disease/median-nail-dystrophy-19.jpg"
+        ],
+        "test_paths": [
+          "Nail Fungus and other Nail Disease/median-nail-dystrophy-17.jpg"
+        ]
+      },
+      {
+        "md5": "088967eadc3c569715b9218c25a24173",
+        "train_paths": [
+          "Acne and Rosacea Photos/08PerioralDerm0203.jpg",
+          "Acne and Rosacea Photos/perioral-dermatitis-35.jpg"
+        ],
+        "test_paths": [
+          "Acne and Rosacea Photos/perioral-dermatitis-35.jpg"
+        ]
+      },
+      {
+        "md5": "08c05cbbac9dc1b7cd829722e7087937",
+        "train_paths": [
+          "Nail Fungus and other Nail Disease/lichen-planus-149.jpg"
+        ],
+        "test_paths": [
+          "Psoriasis pictures Lichen Planus and related diseases/lichen-planus-149.jpg"
+        ]
+      },
+      {
+        "md5": "08f6a447c9c31ff639dc915c6d392a92",
+        "train_paths": [
+          "Eczema Photos/eczema-subacute-8.jpg"
+        ],
+        "test_paths": [
+          "Eczema Photos/eczema-arms-5.jpg"
+        ]
+      },
+      {
+        "md5": "091999edecd38efd350d589b0b6d429a",
+        "train_paths": [
+          "Nail Fungus and other Nail Disease/alopecia-areata-103.jpg"
+        ],
+        "test_paths": [
+          "Hair Loss Photos Alopecia and other Hair Diseases/alopecia-areata-103.jpg"
+        ]
+      },
+      {
+        "md5": "0921320a28176e05ae277e2d476dc214",
+        "train_paths": [
+          "Acne and Rosacea Photos/acne-pustular-61.jpg"
+        ],
+        "test_paths": [
+          "Acne and Rosacea Photos/acne-pustular-61.jpg"
+        ]
+      },
+      {
+        "md5": "0961b303c9def3df524c2e9c06885587",
+        "train_paths": [
+          "Acne and Rosacea Photos/acne-open-comedo-57.jpg"
+        ],
+        "test_paths": [
+          "Acne and Rosacea Photos/acne-open-comedo-57.jpg"
+        ]
+      },
+      {
+        "md5": "09b2019d6c73e9dc95979edb204aaa73",
+        "train_paths": [
+          "Nail Fungus and other Nail Disease/alopecia-areata-7.jpg"
+        ],
+        "test_paths": [
+          "Hair Loss Photos Alopecia and other Hair Diseases/alopecia-areata-7.jpg"
+        ]
+      },
+      {
+        "md5": "09dbd13c1123b932f3ed0b78e85a89aa",
+        "train_paths": [
+          "Eczema Photos/id-reaction-5.jpg"
+        ],
+        "test_paths": [
+          "Tinea Ringworm Candidiasis and other Fungal Infections/id-reaction-5.jpg"
+        ]
+      },
+      {
+        "md5": "0a39bfd148af8c2fa1d6064129198d55",
+        "train_paths": [
+          "Nail Fungus and other Nail Disease/lichen-planus-186.jpg"
+        ],
+        "test_paths": [
+          "Psoriasis pictures Lichen Planus and related diseases/lichen-planus-186.jpg"
+        ]
+      }
+    ]
+  }
+}

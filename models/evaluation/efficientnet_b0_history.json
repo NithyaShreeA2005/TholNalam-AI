@@ -1,0 +1,32 @@
+{
+  "arch": "efficientnet_b0",
+  "preprocessing": "efficientnet_b0",
+  "num_classes": 23,
+  "train_samples": 11481,
+  "val_samples": 2871,
+  "batch_size": 16,
+  "seed": 42,
+  "unfrozen_upper_layers": 23,
+  "hardware": {
+    "cpu_count": 4,
+    "total_ram_gb": 3.78,
+    "avail_ram_gb": 0.06,
+    "gpus": [],
+    "recommended_batch_size": 16
+  },
+  "stage1_best_val_loss": 2.19379,
+  "stage1_best_val_accuracy": 0.3636,
+  "best_val_loss": 2.04105,
+  "best_val_accuracy": 0.3999,
+  "checkpoint_path": "C:\\Users\\USER\\TholNalam AI\\tholnalam\\models\\checkpoints\\efficientnet_b0_best.keras",
+  "note": "Completed 5 Stage 1 epochs and 4 Stage 2 epochs (Stage 2 Epoch 5 interrupted by server restart after Epoch 4 best checkpoint was saved).",
+  "history": {
+    "stage1_epochs": 5,
+    "stage2_epochs": 4,
+    "total_epochs": 9,
+    "accuracy": [0.2015, 0.2777, 0.2993, 0.3215, 0.3424, 0.4034, 0.4146, 0.4237, 0.4381],
+    "val_accuracy": [0.2957, 0.3222, 0.3351, 0.3532, 0.3636, 0.3859, 0.3964, 0.3967, 0.3999],
+    "loss": [3.1497, 2.4535, 2.2925, 2.2050, 2.1423, 1.8737, 1.8244, 1.7567, 1.7262],
+    "val_loss": [2.4882, 2.3070, 2.2569, 2.2216, 2.1938, 2.0988, 2.0549, 2.0594, 2.0411]
+  }
+}

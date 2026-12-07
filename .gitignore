@@ -1,0 +1,20 @@
+# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets & local environment config
+.env
+backend/.env
+
+# Datasets & trained binary model weights
+dataset/
+models/*.keras
+models/*.h5
+models/checkpoints/
+
+# Editor / OS artifacts
+.DS_Store
+Thumbs.db

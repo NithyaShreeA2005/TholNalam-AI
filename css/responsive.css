@@ -6,15 +6,23 @@
 /* ── Tablet: ≤ 1024px ── */
 @media (max-width: 1024px) {
   .hero__inner { gap: var(--space-10); }
+  .hero__illustration-wrap { max-width: 460px; }
   .results-layout { grid-template-columns: 260px 1fr; }
   .footer__grid { grid-template-columns: 1fr 1fr; gap: var(--space-8); }
 }
 
 /* ── Tablet: ≤ 900px ── */
 @media (max-width: 900px) {
-  .hero__inner { grid-template-columns: 1fr; }
-  .hero__visual { order: -1; }
-  .hero__illustration { max-width: 400px; }
+  .hero__inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .hero__content { order: 2; }
+  .hero__visual  { order: 1; }
+  .hero__illustration-wrap { max-width: 420px; margin: 0 auto; }
+  .hero__description { max-width: 100%; margin-left: auto; margin-right: auto; }
+  .hero__actions { justify-content: center; }
+  .hero__stats   { justify-content: center; }
   .hero { padding: var(--space-16) 0 var(--space-20); }
 
   .steps { flex-direction: column; }
@@ -29,6 +37,9 @@
 
   .grid-3 { grid-template-columns: repeat(2, 1fr); }
   .grid-4 { grid-template-columns: repeat(2, 1fr); }
+
+  .cta-band__inner { flex-direction: column; text-align: center; }
+  .cta-band__btn   { margin-left: 0; }
 }
 
 /* ── Tablet: ≤ 768px ── */
@@ -40,6 +51,7 @@
 
   /* Navigation */
   .navbar__nav    { display: none; }
+  .navbar__divider { display: none; }
   .navbar__actions .btn { display: none; }
   .hamburger      { display: flex; }
 
@@ -54,9 +66,11 @@
   /* Hero */
   .hero { padding: var(--space-12) 0 var(--space-16); }
   .hero__visual { display: none; }
+  .hero__inner  { text-align: left; }
   .hero__description { max-width: 100%; }
-  .hero__actions { flex-direction: column; align-items: flex-start; }
+  .hero__actions { flex-direction: column; align-items: flex-start; justify-content: flex-start; }
   .hero__actions .btn { width: 100%; max-width: 320px; }
+  .hero__stats  { justify-content: flex-start; }
 
   /* Grids → single col */
   .grid-2  { grid-template-columns: 1fr; }
@@ -83,6 +97,10 @@
 
   /* Hero indicators */
   .hero__indicators { gap: var(--space-4); }
+
+  /* CTA band */
+  .cta-band__inner { flex-direction: column; text-align: center; }
+  .cta-band__btn   { margin-left: 0; width: 100%; max-width: 280px; justify-content: center; }
 }
 
 /* ── Mobile: ≤ 480px ── */
@@ -100,8 +118,8 @@
   .upload-zone__icon { width: 60px; height: 60px; }
 
   /* Hero */
-  .hero__eyebrow { font-size: 0.6875rem; }
   .hero__title   { font-size: 1.75rem; }
+  .hero__stat-value { font-size: 1.125rem; }
 
   /* Analysis screen */
   .analysis-stage { font-size: 0.875rem; padding: var(--space-3) var(--space-4); }
@@ -121,6 +139,10 @@
 
   /* Hero actions */
   .hero__actions .btn { width: 100%; max-width: 100%; }
+
+  /* Condition pills */
+  .conditions-preview__grid { gap: var(--space-2); }
+  .condition-pill { font-size: 0.8125rem; padding: 6px 14px; }
 }
 
 /* ── Large Desktop: ≥ 1440px ── */
@@ -130,6 +152,7 @@
     --container-pad: 40px;
   }
   .hero__title { font-size: 3.5rem; }
+  .hero__illustration-wrap { max-width: 620px; }
 }
 
 /* ── Print ── */
@@ -139,9 +162,26 @@
   .result-card, .card { border: 1px solid #ccc; page-break-inside: avoid; }
 }
 
-/* -- Upload page two-col ? single col -- */
+/* ── Infographic responsive ── */
+@media (max-width: 768px) {
+  .infographic-zoom-btn { font-size: 0.75rem; padding: 6px 12px; bottom: 10px; right: 10px; }
+  .lightbox__container  { max-width: 100%; padding: 0 var(--space-3); }
+  .lightbox__close      { top: -12px; right: -6px; width: 36px; height: 36px; }
+}
+@media (max-width: 480px) {
+  .infographic-zoom-btn { display: none; } /* tap on image directly on mobile */
+}
+
+/* ── Infographic dark mode ── */
+[data-theme="dark"] .infographic-card__inner {
+  border-color: #1e3250;
+  background: #0d1b2e;
+}
+
+/* -- Upload page two-col → single col -- */
 @media (max-width: 768px) {
   .upload-page-grid { grid-template-columns: 1fr !important; }
   .preview-page-grid { grid-template-columns: 1fr !important; }
   .upload-page-grid aside, .preview-page-grid aside { order: -1; }
 }
+

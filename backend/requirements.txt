@@ -1,19 +1,16 @@
-# TholNalam – Backend Dependencies
-# Install with:  pip install -r requirements.txt
+# TholNalam - Python Dependencies (Python 3.13 compatible)
+# Install inside the project virtual environment:
+#   pip install -r backend/requirements.txt
 
-# Web framework
-fastapi==0.115.5
-uvicorn[standard]==0.32.1
-python-multipart==0.0.12   # required by FastAPI for UploadFile
-
-# ML – use the version that matches your CUDA/cuDNN if you have a GPU
-# CPU-only (Windows):
-tensorflow==2.17.0
-# If you have CUDA 12.x, replace the line above with:
-# tensorflow[and-cuda]==2.17.0
-
-# Image processing (Pillow is likely already installed)
-Pillow>=10.0.0
-
-# Numerics (installed as TF dep, listed for explicitness)
-numpy>=1.24.0
+tensorflow>=2.20.0,<2.23.0
+scikit-learn>=1.6.0,<2.0.0
+fastapi>=0.115.0,<0.170.0
+uvicorn[standard]>=0.32.0,<0.60.0
+python-multipart>=0.0.20
+google-genai>=1.0.0,<4.0.0
+python-dotenv>=1.0.0,<2.0.0
+pillow>=11.0.0,<14.0.0
+numpy>=2.0.0,<2.6.0
+matplotlib>=3.10.0,<3.12.0
+pytest>=8.0.0,<10.0.0
+httpx>=0.28.0,<0.30.0

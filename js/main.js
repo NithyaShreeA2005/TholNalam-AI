@@ -58,9 +58,10 @@ const Utils = {
   /* Format confidence 0–1 → "87%" */
   pct: (v) => `${Math.round(v * 100)}%`,
 
-  /* Title-case a class label: "acne_and_rosacea" → "Acne and Rosacea" */
   formatLabel: (str) =>
-    str.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
+    String(str || '')
+      .replace(/_/g, ' ')
+      .replace(/\b([a-z])/g, c => c.toUpperCase()),
 
   /* Confidence level bucket */
   confidenceLevel: (v) => {

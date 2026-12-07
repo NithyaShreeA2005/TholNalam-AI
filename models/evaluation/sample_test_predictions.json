@@ -1,0 +1,86 @@
+[
+  {
+    "rel_path": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-face-43.jpg",
+    "actual_class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+    "predicted_class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+    "confidence": 0.9886,
+    "correct": true
+  },
+  {
+    "rel_path": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-horn-15.jpg",
+    "actual_class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+    "predicted_class": "Seborrheic Keratoses and other Benign Tumors",
+    "confidence": 0.5732,
+    "correct": false
+  },
+  {
+    "rel_path": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-lesion-48.jpg",
+    "actual_class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+    "predicted_class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+    "confidence": 0.3858,
+    "correct": true
+  },
+  {
+    "rel_path": "Bullous Disease Photos/epidermolysis-bullosa-51.jpg",
+    "actual_class": "Bullous Disease Photos",
+    "predicted_class": "Lupus and other Connective Tissue diseases",
+    "confidence": 0.4404,
+    "correct": false
+  },
+  {
+    "rel_path": "Melanoma Skin Cancer Nevi and Moles/atypical-nevi-10.jpg",
+    "actual_class": "Melanoma Skin Cancer Nevi and Moles",
+    "predicted_class": "Cellulitis Impetigo and other Bacterial Infections",
+    "confidence": 0.1448,
+    "correct": false
+  },
+  {
+    "rel_path": "Melanoma Skin Cancer Nevi and Moles/atypical-nevi-dermoscopy-82.jpg",
+    "actual_class": "Melanoma Skin Cancer Nevi and Moles",
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 0.8881,
+    "correct": true
+  },
+  {
+    "rel_path": "Poison Ivy Photos and other Contact Dermatitis/allergic-contact-dermatitis-104.jpg",
+    "actual_class": "Poison Ivy Photos and other Contact Dermatitis",
+    "predicted_class": "Psoriasis pictures Lichen Planus and related diseases",
+    "confidence": 0.491,
+    "correct": false
+  },
+  {
+    "rel_path": "Scabies Lyme Disease and other Infestations and Bites/spider-bite-20.jpg",
+    "actual_class": "Scabies Lyme Disease and other Infestations and Bites",
+    "predicted_class": "Scabies Lyme Disease and other Infestations and Bites",
+    "confidence": 0.2047,
+    "correct": true
+  },
+  {
+    "rel_path": "Seborrheic Keratoses and other Benign Tumors/melanoma-mimic-15.jpg",
+    "actual_class": "Seborrheic Keratoses and other Benign Tumors",
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 0.91,
+    "correct": false
+  },
+  {
+    "rel_path": "Systemic Disease/sarcoid-19.jpg",
+    "actual_class": "Systemic Disease",
+    "predicted_class": "Acne and Rosacea Photos",
+    "confidence": 0.2921,
+    "correct": false
+  },
+  {
+    "rel_path": "Tinea Ringworm Candidiasis and other Fungal Infections/tinea-versicolor-159.jpg",
+    "actual_class": "Tinea Ringworm Candidiasis and other Fungal Infections",
+    "predicted_class": "Tinea Ringworm Candidiasis and other Fungal Infections",
+    "confidence": 0.2328,
+    "correct": true
+  },
+  {
+    "rel_path": "Warts Molluscum and other Viral Infections/warts-24.jpg",
+    "actual_class": "Warts Molluscum and other Viral Infections",
+    "predicted_class": "Warts Molluscum and other Viral Infections",
+    "confidence": 0.992,
+    "correct": true
+  }
+]
